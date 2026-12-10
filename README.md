@@ -61,4 +61,5 @@ Looking back, my journey has been a continuous cycle of curiosity, experimentati
 ## 🔗 Profiles
 
 - [Codeforces](https://codeforces.com/profile/Th1)
-- [GitHub](https://github.com/YOUR_GITHUB_USERNAME)
+- [Art of Problem Solving (AoPS)](https://artofproblemsolving.com/community/user/Tkn)
+- [GitHub](https://github.com/Th1Thanakorn)
