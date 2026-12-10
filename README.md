@@ -40,8 +40,6 @@ I'm interested in the intersection of mathematics and computer science, particul
 ## 📊 Competitive Programming
 
 [![Codeforces Stats](https://codeforces-readme-stats.vercel.app/api/card?username=Th1)](https://codeforces.com/profile/Th1)
-- **Codeforces:** [Th1](https://codeforces.com/profile/Th1)
-- **Rating:** 1422 — Specialist
 
 ## 🔗 Profiles
 
