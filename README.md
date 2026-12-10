@@ -11,7 +11,9 @@ I'm interested in the intersection of mathematics and computer science, particul
 
 ## 🏆 Achievements
 
+- **Mathematics IPST Camp 1 2024** — Thailand October Camp
 - **Gold Medalist & 2nd Place** — 21st Thailand Mathematical Olympiad (TMO21)
+- **Bronze Medalist** — 20th Thailand Mathematical Olympiad (TMO20)
 
 ## 🔬 Interests
 
