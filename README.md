@@ -39,14 +39,9 @@ I'm interested in the intersection of mathematics and computer science, particul
 
 ## 📊 Competitive Programming
 
+[![Codeforces Stats](https://codeforces-readme-stats.vercel.app/api/card?username=Th1)](https://codeforces.com/profile/Th1)
 - **Codeforces:** [Th1](https://codeforces.com/profile/Th1)
 - **Rating:** 1422 — Specialist
-
-## 📈 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&theme=transparent)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&theme=transparent)
 
 ## 🔗 Profiles
 
