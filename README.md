@@ -27,6 +27,7 @@ Looking back, my journey has been a continuous cycle of curiosity, experimentati
 
 ## 🏆 Achievements
 
+- **1st Place of Thailand** — Simon Marais Mathematics Competition 2026 (Team Contest with Rutthee Youyongwatanakul).
 - **Mathematics IPST Camp 1 (2025)** — Thailand October Camp
 - **Gold Medalist & 2nd Place** — 21st Thailand Mathematical Olympiad (TMO21)
 - **Bronze Medalist** — 20th Thailand Mathematical Olympiad (TMO20)
